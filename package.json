@@ -1,0 +1,30 @@
+{
+  "name": "cineverse-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/vite-inline.mjs dev",
+    "build": "node scripts/vite-inline.mjs build",
+    "preview": "node scripts/vite-inline.mjs preview",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.2",
+    "@vitejs/plugin-react": "^4.2.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "gsap": "^3.15.0",
+    "lenis": "^1.3.25",
+    "lucide-react": "^0.468.0",
+    "qrcode": "^1.5.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "resend": "^6.18.1",
+    "split-type": "^0.3.4",
+    "tailwindcss": "^4.3.2",
+    "vite": "^5.4.21"
+  }
+}
